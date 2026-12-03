@@ -1,4 +1,4 @@
-FROM gradle:9.8.2-jdk25-ubi10@sha256:d14c6786cc6958f61a7f270714f16ea4e0dabcba0a0d19ebcfe8d30e3c878cd4 AS builder
+FROM gradle:9.9.2-jdk25-ubi10@sha256:547909176eb16908c146ac6293f48a51ca36f51ba2f8ce3c86ebfda9661d71bd AS builder
 
 WORKDIR /tmp
 
@@ -16,7 +16,7 @@ RUN --mount=type=cache,target=/home/gradle/.gradle/caches,id=gradle-cache,sharin
     --mount=type=cache,target=/home/gradle/.gradle/wrapper,id=gradle-wrapper,sharing=locked \
     gradle build --no-daemon -x check -x test -x spotlessApply -x spotlessCheck
 
-FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal@sha256:98b00567cd604b1ef5446afe8aee92f1c653c8a04f44466300df96efbef10e43 AS runtime
+FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal@sha256:df06175c274696ba2a0a61d82532a310dcde7b0d43c361467460f281e941cc86 AS runtime
 
 WORKDIR /app
 
