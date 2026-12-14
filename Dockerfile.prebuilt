@@ -2,7 +2,7 @@ FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal@sha256:df06175c274696ba2a0a61d
 
 WORKDIR /app
 
-RUN wget -O /app/grafana-opentelemetry-java.jar https://github.com/grafana/grafana-opentelemetry-java/releases/download/v2.33.1/grafana-opentelemetry-java.jar
+RUN wget -O /app/grafana-opentelemetry-java.jar https://github.com/grafana/grafana-opentelemetry-java/releases/download/v2.34.0/grafana-opentelemetry-java.jar
 
 EXPOSE 8080
 
