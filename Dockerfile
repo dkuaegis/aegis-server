@@ -16,7 +16,7 @@ RUN --mount=type=cache,target=/home/gradle/.gradle/caches,id=gradle-cache,sharin
     --mount=type=cache,target=/home/gradle/.gradle/wrapper,id=gradle-wrapper,sharing=locked \
     gradle build --no-daemon -x check -x test -x spotlessApply -x spotlessCheck
 
-FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal@sha256:df06175c274696ba2a0a61d82532a310dcde7b0d43c361467460f281e941cc86 AS runtime
+FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal@sha256:eb54ab9fe732eadbd68a10252d959cdc5be7bf568e3cb54f89fd8d9fedcf131c AS runtime
 
 WORKDIR /app
 
