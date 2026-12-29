@@ -1,4 +1,4 @@
-FROM gradle:9.9.2-jdk25-ubi10@sha256:547909176eb16908c146ac6293f48a51ca36f51ba2f8ce3c86ebfda9661d71bd AS builder
+FROM gradle:9.9.3-jdk25-ubi10@sha256:034e14fb6659af9be4962180cb015c68190bb5af7c4d1845ee014133194b6c9b AS builder
 
 WORKDIR /tmp
 
